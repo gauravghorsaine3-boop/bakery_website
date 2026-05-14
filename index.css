@@ -1,0 +1,57 @@
+.herosection {
+    background-image: url("/images/hero-section.svg");
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    opacity: 1;
+
+
+}
+
+.navigation-bar {
+    
+    position: absolute;
+    top: 0px;
+    left: 68px;
+    right: 0;
+    z-index: 999;
+    display: flex;
+    gap: 138px;
+    align-items: center;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+li {
+    float: left;
+}
+
+li a {
+    margin: 0 20px;
+    font-size: 22px;
+    font-family: 'Poppins', sans-serif;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    
+}
+.active {
+
+    color: #E9BD8C;
+}
+
+
+
+li ul {
+    display: none;
+    position: absolute;
+
+}
